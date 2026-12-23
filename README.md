@@ -4,7 +4,7 @@ Quarry is a SQL playground that runs entirely in the browser. You write a query,
 
 ![Quarry showing a solved challenge, the SQL editor, the result table, and the schema](docs/screenshot.png)
 
-**Live site:** add the public URL here
+**Live site:** [https://brisk-zenith-6f94.apps.grok.bot](https://brisk-zenith-6f94.apps.grok.bot)
 
 ## Features
 
