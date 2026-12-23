@@ -1,0 +1,51 @@
+{
+  "name": "quarry",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A browser SQL playground with practice challenges, powered by SQLite compiled to WebAssembly.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Sai Harshit Thota",
+  "scripts": {
+    "postinstall": "node scripts/copy-wasm.mjs",
+    "dev": "node scripts/copy-wasm.mjs && vite",
+    "build": "node scripts/copy-wasm.mjs && tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "typecheck": "tsc -b --pretty false",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@codemirror/commands": "^6.11.2",
+    "@codemirror/lang-sql": "^6.10.0",
+    "@codemirror/language": "^6.13.1",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.44.4",
+    "@fontsource/fraunces": "^5.3.2",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/source-sans-3": "^5.3.2",
+    "@lezer/highlight": "^1.2.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sql.js": "^1.17.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/sql.js": "^1.16.1",
+    "@vitejs/plugin-react": "^6.4.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.15.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.77.0",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}
